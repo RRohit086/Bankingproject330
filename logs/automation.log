@@ -1,0 +1,20 @@
+2025-09-14 15:59:35 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\rc611\eclipse-workspace\bank330\testnglisters.xml
+
+2025-09-14 15:59:43 INFO  TC_01Register:12 - strating of home page
+2025-09-14 15:59:45 INFO  TC_01Register:15 - starting of register page
+2025-09-14 15:59:47 INFO  TC_01Register:29 - end of register test case
+2025-09-14 16:03:07 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\rc611\eclipse-workspace\bank330\testnglisters.xml
+
+2025-09-14 16:03:12 INFO  TC_01Register:12 - strating of home page
+2025-09-14 16:03:12 INFO  TC_01Register:15 - starting of register page
+2025-09-14 16:03:14 INFO  TC_01Register:29 - end of register test case
+2025-09-14 16:03:24 INFO  TC_003_LoginDDT:24 - **** Starting TC_003_LoginDDT *****
+2025-09-14 16:03:25 INFO  TC_003_LoginDDT:24 - **** Starting TC_003_LoginDDT *****
+2025-09-14 16:03:26 INFO  TC_003_LoginDDT:70 - **** Finished TC_003_LoginDDT *****
+2025-09-14 16:03:26 INFO  TC_003_LoginDDT:24 - **** Starting TC_003_LoginDDT *****
+2025-09-14 16:03:27 INFO  TC_003_LoginDDT:70 - **** Finished TC_003_LoginDDT *****
+2025-09-14 16:03:27 INFO  TC_003_LoginDDT:24 - **** Starting TC_003_LoginDDT *****
+2025-09-14 16:03:27 INFO  TC_003_LoginDDT:70 - **** Finished TC_003_LoginDDT *****
+2025-09-14 16:03:27 INFO  TC_003_LoginDDT:24 - **** Starting TC_003_LoginDDT *****
